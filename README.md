@@ -1,4 +1,4 @@
-# Alervites AT1 – polskie menu i nowe grafiki / Polish menu and new graphics
+# Alervites AT1 – polskie menu, mowa i nowe grafiki / Polish menu, speech and new graphics
 
 > [!WARNING]
 > **PL: Projekt wyłącznie w celach edukacyjnych. Modyfikacja może trwale uszkodzić radio i unieważnić gwarancję. Robisz to na własną odpowiedzialność.**
@@ -12,6 +12,7 @@ Nieoficjalny projekt, niezwiązany z producentem. / Unofficial project, not affi
 | Modyfikacja i wgrywanie / Modify and flash | [Instrukcja](docs/INSTRUKCJA.pl.md) | [Guide](docs/GUIDE.en.md) |
 | Naprawa radia w pętli restartów / Fix a boot loop | [Naprawa](docs/NAPRAWA.pl.md) | [Recovery](docs/RECOVERY.en.md) |
 | Teksty / Texts | [translations.csv](docs/translations.csv) | [translations.csv](docs/translations.csv) |
+| Mowa / Speech | [voice.csv](docs/voice.csv) | [voice.csv](docs/voice.csv) |
 
 ## Szybki start / Quick start
 
@@ -27,6 +28,7 @@ Style / styles: `hud`, `neon`, `flat`. Wynik wgrywa się programem producenta QM
 | Styl / Style | Stan / Status |
 |---|---|
 | `hud` | sprawdzony na radiu / tested on a radio |
+| polska mowa (fonetyczna) / Polish speech (phonetic) | sprawdzona na radiu / tested on a radio |
 | `neon`, `flat` | sprawdzone tylko pliki / files verified only, not tested on a radio |
 
 ![screens](previews/screens.png)

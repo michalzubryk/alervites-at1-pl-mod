@@ -48,6 +48,15 @@ Edytuj słownik `PL` w `tools/at1_translate.py`, a potem zbuduj paczkę w trybie
 - Narzędzie omija problem: polskie teksty trafiają w miejsce po chińskich, a zmieniane są tylko wskaźniki języka chińskiego. Angielski zostaje oryginalny.
 - Używaj tylko liter ASCII, bo czcionka radia nie ma polskich znaków. Nie przekraczaj długości oryginału.
 
+## 6. Polska mowa
+
+Komunikaty głosowe czyta syntezator iFLYTEK. Nie znaleziono w nim polskiego głosu, dlatego polskie komunikaty są zapisane **fonetycznie** dla angielskiego głosu, np. „Vee tie” zamiast „Witaj”.
+
+- W oryginale mowa jest na stałe angielska (funkcja pod `0x7e80` zawsze zwraca 1). Łatka zamienia ją na skok do funkcji języka menu: **Polski** mówi po polsku, **English** oryginalnie po angielsku.
+- Teksty czytane są oddzielone od ekranowych, więc na ekranie zostaje normalna pisownia. Wyjątek to „Brak grup”: ten sam tekst jest czytany i wyświetlany.
+- Wymowę zmienisz w słowniku `MOWA` w `tools/at1_translate.py`. Lista komunikatów: [voice.csv](voice.csv).
+
 ## Ograniczenia
 
-Komunikaty głosowe czyta syntezator iFLYTEK. Nie znaleziono w nim polskiego, więc polskie teksty mogą brzmieć dziwnie. Syntezator jest częścią obrazu modemu, którego suma jest w certyfikacie, więc go nie ruszamy.
+- Głos ma obcy akcent, a nazwy grup i osób czyta po angielsku.
+- Syntezator jest częścią obrazu modemu, którego suma jest w certyfikacie, więc go nie ruszamy.

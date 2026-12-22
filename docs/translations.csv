@@ -1,16 +1,6 @@
 English (original),Polski
-Welcome to use the public network intercom,Witaj w radiu PoC
-login ok,Zalogow.
-enter,Wejdz
-Please charged,Naladuj radio
-call successfull,Polaczono
-exit temp call,Koniec rozm.
-temp call,Rozmowa
 No Groups,Brak grup
-Invalid Version,Zla wersja
-Join Group OK,W grupie
-line off,Offline
-Enter Factory Mode,Tryb serwisowy
+Invalid Version,Blad
 Factory Test,Test fabr.
 Keys Test,Test klaw
 Hold PTT talk,Mow z PTT
@@ -33,7 +23,7 @@ Test End,Koniec
 Groups Max!,Limit grup!
 No Permission!,Brak prawa!
 Timeout!,Za dlugo
-Query Code,Pobr. kod
+Query Code,Kod grupy
 Group ID:,ID grupy:
 Share Code:,Kod grupy:
 Share Code,Kod grupy
@@ -66,11 +56,11 @@ ModuleVer:,Wer. mod.:
 Bind QRCode,Kod QR
 OK,OK
 Back,Wroc
-Call,Rozm
+Call,Wybor
 Unlogined,Wylogow.
 Main Menu,Menu
 Disband Group,Usun grupe
-Group Option,Opcje grupy
+Group Option,Ustawienia
 About,Info
 [UP]Add,[^]+1
 [DOWN]Move,[v]Dalej
@@ -98,7 +88,7 @@ CurZone:,Obecna:
 SelZone:,Wybor:
 Not Active,Nieaktywne
 Active,Aktyw.
-Actived&Reboot,"Aktywny,start"
+Actived&Reboot,Aktyw.
 RX Backlight,Podsw. odb.
 Hp Mic Gain,Mikrofon sluch.
 Mic Gain,Mikrofon

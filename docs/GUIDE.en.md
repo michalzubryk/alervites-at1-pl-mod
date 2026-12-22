@@ -48,6 +48,15 @@ Edit the `PL` dictionary in `tools/at1_translate.py`, then build in `custom` mod
 - The tool avoids this: new texts go into the space freed by the Chinese ones, and only the Chinese language pointers change. English stays original.
 - Use ASCII only, as the radio font has no Polish letters. Do not exceed the original length.
 
+## 6. Polish speech
+
+Voice prompts are read by an iFLYTEK speech synthesizer. No Polish voice was found in it, so the Polish prompts are spelled **phonetically** for the English voice, e.g. "Vee tie" for "Witaj".
+
+- In the original, speech is fixed to English (the function at `0x7e80` always returns 1). The patch turns it into a jump to the menu language function: **Polski** speaks Polish, **English** speaks the original English.
+- Spoken texts are separate from on-screen ones, so the screen keeps normal spelling. The exception is "Brak grup" (No Groups): the same text is spoken and displayed.
+- Change the pronunciation in the `MOWA` dictionary in `tools/at1_translate.py`. List of prompts: [voice.csv](voice.csv).
+
 ## Limitations
 
-Voice prompts are read by an iFLYTEK speech synthesizer. No Polish voice was found in it, so Polish texts may sound odd. The synthesizer is part of the modem image, whose hash is stored in a certificate, so it is left alone.
+- The voice has a foreign accent and reads group and user names in English.
+- The synthesizer is part of the modem image, whose hash is stored in a certificate, so it is left alone.
