@@ -1,0 +1,192 @@
+English (original),Polski
+Welcome to use the public network intercom,Witaj w radiu PoC
+login ok,Zalogow.
+enter,Wejdz
+Please charged,Naladuj radio
+call successfull,Polaczono
+exit temp call,Koniec rozm.
+temp call,Rozmowa
+No Groups,Brak grup
+Invalid Version,Zla wersja
+Join Group OK,W grupie
+line off,Offline
+Enter Factory Mode,Tryb serwisowy
+Factory Test,Test fabr.
+Keys Test,Test klaw
+Hold PTT talk,Mow z PTT
+Hold HP_PTT talk,Mow z PTT sluch.
+PTT Test,Test PTT
+HP_PTT Test,PTT sluch.
+Key Down To Next,Nacisnij klawisz
+recording,Nagrywam
+record end,Nagrano
+playing,Odtwarz.
+play end,Koniec
+Disband,Usun
+Exit,Wyj.
+Menu,Menu
+Query,Szuk
+ShortCut,Skrot
+Pls Wait...,Czekaj...
+Operated Fail!,Nie udalo sie!
+Test End,Koniec
+Groups Max!,Limit grup!
+No Permission!,Brak prawa!
+Timeout!,Za dlugo
+Query Code,Pobr. kod
+Group ID:,ID grupy:
+Share Code:,Kod grupy:
+Share Code,Kod grupy
+Eexit Group,Opusc gr.
+Life Time:,Waznosc:
+China Mobile,China Mobile
+China Telecom,China Telecom
+China Unicom,China Unicom
+Mobile Network,Siec komorkowa
+Speaking,Nadaje
+Temp,Tym.
+Create Group,Nowa grupa
+Network Reset,Reset sieci
+Group Name:,Grupa:
+Connecting.,Laczenie.
+Net Searching.,Szukam sieci.
+Power Off...,Wylaczam...
+Low Power Off,Slaba bateria
+Insert Card!,Wloz SIM!
+No Network!,Brak sieci!
+login fail,Blad log.
+Scan To Bind,Skanuj kod
+Join Fail,Nieudane
+Bind Code,Kod pary
+AppVer:,Apl.:
+PlugIn:,Wtyk.:
+PocVer:,PoC:
+Module:,Modul:
+ModuleVer:,Wer. mod.:
+Bind QRCode,Kod QR
+OK,OK
+Back,Wroc
+Call,Rozm
+Unlogined,Wylogow.
+Main Menu,Menu
+Disband Group,Usun grupe
+Group Option,Opcje grupy
+About,Info
+[UP]Add,[^]+1
+[DOWN]Move,[v]Dalej
+Yes or No?,Na pewno?
+Join Group,Dolacz
+Enter Code,Wpisz kod
+Original Group,Grupa glowna
+Keep,Zost
+Replace,Zamien
+Success!,Gotowe!
+Kit Member,Usun osobe
+System Settings,Ustawienia
+Backlight Settings,Podswietlenie
+Power Settings,Zasilanie
+Voice Option,Opcje glosu
+Key Tone,Klawisze
+PTT Tone,Ton PTT
+SIM Option,Karta SIM
+Startup Volume,Glosn. startu
+TTS Volume,Glos TTS
+No SIM,Brak SIM
+No Data,Brak
+Time Zone,Strefa
+CurZone:,Obecna:
+SelZone:,Wybor:
+Not Active,Nieaktywne
+Active,Aktyw.
+Actived&Reboot,"Aktywny,start"
+RX Backlight,Podsw. odb.
+Hp Mic Gain,Mikrofon sluch.
+Mic Gain,Mikrofon
+All Groups,Grupy
+Member List,Lista osob
+Call Invalid,Bledne pol.
+Temp Call,Rozmowa
+Detail,Dane
+Select,Wybor
+No,Nie
+Member Detail,Dane osoby
+Native,To ja
+Owner,Szef
+Next,Nast.
+Last,Pop.
+KeyPad Locked,Blokada klaw.
+Busy...,Zajety.
+Query Fail,Blad
+Update,Aktual
+Version Update,Aktualizacja
+Cur Ver,Obecna
+New Ver,Nowa
+Checking,Sprawdzam
+Version Ready,Jest nowa
+Latest Ver,Aktualna
+Power low / Please charge,Slaba bateria / Naladuj
+Upgrade reboot / Display off / Don't shutdown / About 3 mins / Sure to upgrade,Restart radia / Ekran zgasnie / Nie wylaczaj! / Potrwa 3 min / Aktualizowac?
+Reboot soon,Restart...
+Temp user,Tymczas.
+Device Unbind,Odlacz radio
+No Any Group,Brak grupy
+Language Setting,Jezyk
+My Location,Polozenie
+Recent Submited,Ost. wyslanie
+coordinate,Wspolrz.
+Address,Adres
+Monitor Setting,Nasluch
+Monitor Groups,Nasluch grup
+Monitor Editor,Zmien nasluch
+Monitored,Sluchane
+Reset & Reboot / Yes Or No?,Reset i restart / Na pewno?
+Monitor Sets,Nasluch
+System Sets,Ustawienia
+Group List,Lista grup
+Group Code,Kod grupy
+Quit Group,Opusc gr.
+Backlight Set,Podswietlen.
+SIM Select,Karta SIM
+Language Settings,Jezyk
+MIC Gain,Mikr.
+HP MIC Gain,Mikr. sluch
+Always,Zawsze
+10 s,10 s
+20 s,20 s
+30 s,30 s
+60 s,60 s
+Battery Saver,Oszczedny
+Monster,Wydajny
+Chinese,Polski
+English,English
+Smooth,Plynny
+Real-time,Na zywo
+Off,Wyl.
+On,Wl.
+SIM1,SIM1
+SIM2,SIM2
+Auto,Auto
+Level 1,Poz. 1
+Level 2,Poz. 2
+Level 3,Poz. 3
+Level 4,Poz. 4
+Level 5,Poz. 5
+Sunday,Niedz.
+Monday,Pon.
+Tuesday,Wtorek
+Wednesday,Sroda
+Thursday,Czwartek
+Friday,Piatek
+Saturday,Sobota
+Tone1,Ton 1
+Tone2,Ton 2
+Tone3,Ton 3
+Tone4,Ton 4
+Level1,Poz.1
+Level2,Poz.2
+Level3,Poz.3
+Level4,Poz.4
+Level5,Poz.5
+Invite Member,Zapros
+Exit Group,Opusc gr.
+Kit This Member,Usun osobe
