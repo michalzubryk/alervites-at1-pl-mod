@@ -50,13 +50,20 @@ Edytuj słownik `PL` w `tools/at1_translate.py`, a potem zbuduj paczkę w trybie
 
 ## 6. Polska mowa
 
-Komunikaty głosowe czyta syntezator iFLYTEK. Nie znaleziono w nim polskiego głosu, dlatego polskie komunikaty są zapisane **fonetycznie** dla angielskiego głosu, np. „Vee tie” zamiast „Witaj”.
+Wbudowany syntezator iFLYTEK nie ma polskiego głosu, dlatego 11 komunikatów to **polskie nagrania** odtwarzane zamiast niego. Lista: [voice.csv](voice.csv).
 
-- W oryginale mowa jest na stałe angielska (funkcja pod `0x7e80` zawsze zwraca 1). Łatka zamienia ją na skok do funkcji języka menu: **Polski** mówi po polsku, **English** oryginalnie po angielsku.
-- Teksty czytane są oddzielone od ekranowych, więc na ekranie zostaje normalna pisownia. Wyjątek to „Brak grup”: ten sam tekst jest czytany i wyświetlany.
-- Wymowę zmienisz w słowniku `MOWA` w `tools/at1_translate.py`. Lista komunikatów: [voice.csv](voice.csv).
+- Przy języku **Polski** radio odtwarza nagranie, a nazwę osoby lub grupy doczytuje syntezator. Przy **English** mowa zostaje oryginalna.
+- Nagranie przerywa się, gdy zacznie się rozmowa. Jeśli się nie uruchomi, radio czyta zapis fonetyczny (np. „Vee tie” zamiast „Witaj”).
+- Głośność: „Glos TTS”, a dla powitania „Glosn. startu”.
+
+**Własne nagrania:** podmień pliki w folderze `voice/` (WAV, mono, 16 bitów, 8000 Hz, te same nazwy) i zbuduj paczkę w trybie `custom`. Potrzebny jest `clang`. Razem mieści się ok. 20 sekund.
+
+**Jak to działa**
+- Partycja aplikacji ma 811008 bajtów, a oryginalna aplikacja 645588. Kod i nagrania (8 bitów, µ-law) są dopisane za jej końcem.
+- W starej części zmienia się tylko 10 wskaźników do funkcji mówiących. Kod jest w `tools/at1_voice.c` i używa wyłącznie funkcji, które aplikacja sama wywołuje.
+- W oryginale mowa jest na stałe angielska (funkcja `0x7e80`). Łatka zamienia ją na skok do funkcji języka menu.
 
 ## Ograniczenia
 
-- Głos ma obcy akcent, a nazwy grup i osób czyta po angielsku.
+- Nazwy osób i grup czyta angielski syntezator, więc mają obcy akcent.
 - Syntezator jest częścią obrazu modemu, którego suma jest w certyfikacie, więc go nie ruszamy.

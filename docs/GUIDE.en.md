@@ -50,13 +50,20 @@ Edit the `PL` dictionary in `tools/at1_translate.py`, then build in `custom` mod
 
 ## 6. Polish speech
 
-Voice prompts are read by an iFLYTEK speech synthesizer. No Polish voice was found in it, so the Polish prompts are spelled **phonetically** for the English voice, e.g. "Vee tie" for "Witaj".
+The built-in iFLYTEK synthesizer has no Polish voice, so 11 prompts are **Polish recordings** played instead of it. List: [voice.csv](voice.csv).
 
-- In the original, speech is fixed to English (the function at `0x7e80` always returns 1). The patch turns it into a jump to the menu language function: **Polski** speaks Polish, **English** speaks the original English.
-- Spoken texts are separate from on-screen ones, so the screen keeps normal spelling. The exception is "Brak grup" (No Groups): the same text is spoken and displayed.
-- Change the pronunciation in the `MOWA` dictionary in `tools/at1_translate.py`. List of prompts: [voice.csv](voice.csv).
+- With the language set to **Polski** the radio plays a recording, and the synthesizer then reads the user or group name. With **English** the speech stays original.
+- A recording stops when a call starts. If it cannot be played, the radio reads a phonetic text (e.g. "Vee tie" for "Witaj").
+- Volume: "Glos TTS" (TTS Volume), and "Glosn. startu" (Startup Volume) for the greeting.
+
+**Your own recordings:** replace the files in `voice/` (WAV, mono, 16-bit, 8000 Hz, same names) and build in `custom` mode. This needs `clang`. About 20 seconds fit in total.
+
+**How it works**
+- The application partition is 811008 bytes and the original application is 645588. The code and recordings (8-bit µ-law) are appended after its end.
+- In the old part only 10 pointers to the speaking functions change. The code is in `tools/at1_voice.c` and uses only functions the application already calls.
+- In the original, speech is fixed to English (function `0x7e80`). The patch turns it into a jump to the menu language function.
 
 ## Limitations
 
-- The voice has a foreign accent and reads group and user names in English.
+- User and group names are read by the English synthesizer, so they have a foreign accent.
 - The synthesizer is part of the modem image, whose hash is stored in a certificate, so it is left alone.

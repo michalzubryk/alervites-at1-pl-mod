@@ -28,7 +28,7 @@ Style / styles: `hud`, `neon`, `flat`. Wynik wgrywa się programem producenta QM
 | Styl / Style | Stan / Status |
 |---|---|
 | `hud` | sprawdzony na radiu / tested on a radio |
-| polska mowa (fonetyczna) / Polish speech (phonetic) | sprawdzona na radiu / tested on a radio |
+| polska mowa (nagrania) / Polish speech (recordings) | sprawdzona na radiu / tested on a radio |
 | `neon`, `flat` | sprawdzone tylko pliki / files verified only, not tested on a radio |
 
 ![screens](previews/screens.png)
@@ -43,4 +43,6 @@ Style / styles: `hud`, `neon`, `flat`. Wynik wgrywa się programem producenta QM
 ## Licencja / License
 
 Kod i własne grafiki: [MIT](LICENSE). Nazwa i logo Alervites należą do ich właściciela. / Code and own graphics: [MIT](LICENSE). The Alervites name and logo belong to their owner.
+Nagrania w `voice/` / Recordings in `voice/`: wygenerowane / generated with [Piper](https://github.com/OHF-Voice/piper1-gpl), głos / voice `pl_PL-gosia-medium` (dane / dataset: CC0).
+
 `welcome_debian_preview.jpg`: przerobione logo / modified Debian Open Use Logo, © 1999 Software in the Public Interest, Inc., LGPL-3.0+ / CC BY-SA 3.0.

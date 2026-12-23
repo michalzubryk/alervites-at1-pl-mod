@@ -3,7 +3,7 @@
 EN: Builds a ready-to-flash ZIP from the ORIGINAL vendor package and the patches in this repository.
 
   at1_build.py ORIGINAL.zip hud|neon|flat [OUT.zip]
-  at1_build.py ORIGINAL.zip custom GRAPHICS_DIR OUT.zip      (own graphics + texts from at1_translate.py)
+  at1_build.py ORIGINAL.zip custom GRAPHICS_DIR OUT.zip      (own graphics, texts from at1_translate.py, recordings from voice/ - needs clang)
 """
 import base64, copy, hashlib, json, os, sys, zipfile
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
@@ -23,7 +23,8 @@ def main(a):
     if a[1] == 'custom':
         from at1_translate import spolszcz
         from at1_fs import replace
-        new = {'customer_app.bin': spolszcz(app)[0], 'customer_usr.bin': replace(usr, a[2])[0]}; out = a[3]
+        from at1_voice import dodaj
+        new = {'customer_app.bin': dodaj(spolszcz(app)[0], os.path.join(HERE, '..', 'voice'))[0], 'customer_usr.bin': replace(usr, a[2])[0]}; out = a[3]
     else:
         new = {'customer_app.bin': apply('customer_app-pl.json', app), 'customer_usr.bin': apply('customer_usr-%s.json' % a[1], usr)}
         out = a[2] if len(a) > 2 else 'AT1_EU-EN-V26032-PL-%s.zip' % a[1].upper()
